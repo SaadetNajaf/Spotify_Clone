@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotify Clone</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./styles/style.css" />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body>
+    <!-- Layout -->
+    <div class="layout">
+      <!-- *Sidebar -->
+      <aside>
+        <!-- Logo -->
+        <figure class="logo">
+          <img src="./images/logo.png" alt="Spotify Logo" loading="lazy" />
+          <span>Spotify</span>
+        </figure>
+
+        <!-- Navigation -->
+        <nav class="sidebar-nav">
+          <a href="#" aria-label="Ana Sayfa">
+            <i class="bi bi-house"></i>
+            <span>Ana Sayfa</span>
+          </a>
+          <a href="#" aria-label="Arama">
+            <i class="bi bi-search"></i>
+            <span>Arama</span>
+          </a>
+          <a href="#" aria-label="Kütüphaneler">
+            <i class="bi bi-collection"></i>
+            <span>Kütüphaneler</span>
+          </a>
+          <a href="#" aria-label="Çalma Listeleri">
+            <i class="bi bi-music-note-list"></i>
+            <span>Çalma Listeleri</span>
+          </a>
+          <a href="#" aria-label="Beğenilen Şarkılar">
+            <i class="bi bi-heart"></i>
+            <span>Beğenilen Şarkılar</span>
+          </a>
+        </nav>
+      </aside>
+
+      <!-- *Main Content -->
+      <main>
+        <!-- ?Header -->
+        <header>
+          <!-- Search Form -->
+          <form class="search-form" role="search">
+            <input
+              type="search"
+              placeholder="Müzik arayınız..."
+              aria-label="Müzik arayın"
+            />
+            <button type="submit" aria-label="Ara" title="Ara">
+              <i class="bi bi-search"></i>
+            </button>
+          </form>
+
+          <!-- Top Nav -->
+          <nav class="top-nav">
+            <span>Premium</span>
+            <span>Destek</span>
+            <span>Oturum Aç</span>
+          </nav>
+        </header>
+
+        <!-- ? Section  -->
+        <section aria-label="Popüler Müzikler">
+          <!-- Title -->
+          <h2 id="title">Popüler Müzikler</h2>
+
+          <!-- Music List -->
+          <div id="list"></div>
+        </section>
+      </main>
+    </div>
+
+    <!-- * Player -->
+    <div class="player">
+      <!-- Info -->
+      <div class="info">
+        <img
+          src="https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/99/4a/a6/994aa6ee-8232-c580-a7a4-1d4dfd602511/00602498648841.rgb.jpg/400x400cc.jpg"
+          alt="Eminem - Mockingbird"
+        />
+        <div class="details">
+          <h5>Mockingbird</h5>
+          <p>Eminem</p>
+        </div>
+      </div>
+
+      <!-- Audio -->
+      <audio
+        controls
+        src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/65/c6/15/65c61537-1c2f-e2bd-0f26-2ed9818fb86f/mzaf_9317418265960662555.plus.aac.ep.m4a"
+        preload="metadata"
+      ></audio>
+
+      <!-- Icons -->
+      <div class="icons">
+        <i class="bi bi-music-note-list"></i>
+        <i class="bi bi-boombox"></i>
+        <i class="bi bi-pc-display"></i>
+      </div>
+    </div>
+
+    <!-- * Js Bağlantı -->
+    <script src="./js/main.js" type="module"></script>
+  </body>
+</html>
